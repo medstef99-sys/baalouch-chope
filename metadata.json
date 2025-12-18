@@ -1,0 +1,7 @@
+{
+  "name": "BAALOUCH CHOPE",
+  "description": "A sophisticated peer-to-peer luxury fashion marketplace where buyers and sellers connect to exchange pre-loved high-end garments.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
